@@ -136,7 +136,7 @@ Pista: SUM(CASE ... END) y COUNT(*).
 - Interpretación: …
 
 ### B4. Contar sin sumar
-Cuenta los pedidos pagados usando COUNT y CASE. Compara con COUNT de una bandera 1/0.
+Cuenta los pedidos pagados usando COUNT y CASE (sin else definido solo case *condicion* end. Compara con COUNT de una bandera 1/0.
 
 Pista: COUNT ignora NULL, pero cuenta ceros.
 
